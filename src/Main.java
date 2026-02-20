@@ -36,6 +36,7 @@ public class Main {
 
         int leftDistance = 0;
         int message = 0;
+        int mess = 0;
         do {
             leftDistance = leftDistance + 500;
             message++;
@@ -44,10 +45,11 @@ public class Main {
         while (leftDistance <= 42195 && (42195-leftDistance) > 500);
 
         System.out.println("то же самое с циклом for");
-        for (int i = 0; i < 42195; i++) {
-            if (i % 500 == 0){
-            System.out.println("Держитесь! Осталось " + (42195 - i) + " метров");
-            }
+        int leftForDistance = 500;
+        for (; leftForDistance <= 42195; leftForDistance = leftForDistance + 500) {
+            mess++;
+            System.out.println(mess + ". Держитесь! Осталось " + (42195 - leftForDistance) + " метров");
+
         }
 
         System.out.println("task 3");
